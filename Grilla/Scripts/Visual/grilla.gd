@@ -71,7 +71,6 @@ func _dibujar_capa_arrastre() -> void:
 		return
 	_dibujar_marco(_capa_arrastre, agarrado.ancla, agarrado.dimensiones, EstadoCasilla.SELECCIONADO)
 
-
 func _estado_de(item: Node, bajo_el_mouse: Node) -> int:
 	if item == item_seleccionado:
 		return EstadoCasilla.SELECCIONADO

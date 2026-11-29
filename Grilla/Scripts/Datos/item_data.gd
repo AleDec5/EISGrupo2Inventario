@@ -5,6 +5,16 @@ enum Tipo { NINGUNO, ARMA, CALZADO, PANTALON, TORSO, SOMBRERO, CONSUMIBLE, EQUIP
 enum CategoriaIcono { NINGUNA, ARMA_DISTANCIA, ARMA_MELEE, CONSUMIBLE_HABILIDAD, CONSUMIBLE_SANACION,CONSUMIBLE_CREACION,ARMADURA }
 enum TierColor { VERDE = 1, CIAN = 2, VIOLETA = 3, NARANJA = 4 }
 
+const ICONOS_CATEGORIA: Dictionary = {
+	CategoriaIcono.NINGUNA: null,
+	CategoriaIcono.ARMA_DISTANCIA: preload("res://Assets/Items/Iconos/consumibles/arma_rango.tres"),
+	CategoriaIcono.ARMA_MELEE: preload("res://Assets/Items/Iconos/consumibles/arma_mele.tres"),
+	CategoriaIcono.CONSUMIBLE_HABILIDAD: preload("res://Assets/Items/Iconos/consumibles/consumible_habilidad.tres"),
+	CategoriaIcono.CONSUMIBLE_SANACION: preload("res://Assets/Items/Iconos/consumibles/consumible_sanacion.tres"),
+	CategoriaIcono.CONSUMIBLE_CREACION: preload("res://Assets/Items/Iconos/consumibles/consumible_creacion.tres"),
+	CategoriaIcono.ARMADURA: preload("res://Assets/Items/Iconos/consumibles/indumentaria.tres"),
+}
+
 const LIMITE_MAXIMO: int = 64
 const NIVEL_MAXIMO: int = 4
 const TIER_MAXIMO: int = 4
@@ -65,6 +75,7 @@ const NOMBRES_TIPO: Dictionary = {
 @export var alcance: float = 0.0
 @export var capacidad_cargador: int = 0
 @export var calibre: String = ""
+@export var efecto_especial_arma: String = ""
 
 @export_group("Efecto al consumir")
 @export var cura_instantanea: int = 0
@@ -94,7 +105,9 @@ func nombre_tipo() -> String:
 
 func es_mismo(otro: ItemData) -> bool:
 	return otro != null and (self == otro or (nombre != "" and nombre == otro.nombre))
-
+	
+func obtener_icono_categoria() -> Texture2D:
+	return ICONOS_CATEGORIA.get(categoria_icono, null)
 
 func obtener_modificadores() -> Dictionary:
 	var fijos: Dictionary = {

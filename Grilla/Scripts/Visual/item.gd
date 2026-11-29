@@ -1,15 +1,6 @@
 class_name ItemGrilla
 extends Sprite2D
 
-const ICONOS_CATEGORIA: Dictionary = {
-	ItemData.CategoriaIcono.ARMA_DISTANCIA: preload("res://Assets/Items/Iconos/consumibles/arma_rango.tres"),
-	ItemData.CategoriaIcono.ARMA_MELEE: preload("res://Assets/Items/Iconos/consumibles/arma_mele.tres"),
-	ItemData.CategoriaIcono.CONSUMIBLE_HABILIDAD: preload("res://Assets/Items/Iconos/consumibles/consumible_habilidad.tres"),
-	ItemData.CategoriaIcono.CONSUMIBLE_SANACION: preload("res://Assets/Items/Iconos/consumibles/consumible_sanacion.tres"),
-	ItemData.CategoriaIcono.CONSUMIBLE_CREACION: preload("res://Assets/Items/Iconos/consumibles/consumible_creacion.tres"),
-	ItemData.CategoriaIcono.ARMADURA: preload("res://Assets/Items/Iconos/consumibles/indumentaria.tres"),
-}
-
 const TEXTURAS_NIVEL: Array[Texture2D] = [
 	preload("res://Assets/Items/Iconos/niveles/nivel_1.tres"),
 	preload("res://Assets/Items/Iconos/niveles/nivel_2.tres"),
@@ -40,7 +31,13 @@ const DURACION_ROTACION: float = 0.1
 const TAMAÑO_FUENTE: int = 10
 const GROSOR_CONTORNO: int = 3
 
-var data: ItemData = null
+var data: ItemData = null:
+	set(valor):
+		data = valor
+		if is_node_ready():
+			if data and data.texture:
+				_ajustar_textura_y_escala()
+			actualizar_indicadores()
 var esta_agarrado: bool = false
 var pasos_rotacion: int = 0
 
@@ -98,7 +95,13 @@ func _ready() -> void:
 	if data and data.texture:
 		_ajustar_textura_y_escala()
 
-	actualizar_indicadores()
+	set_notify_transform(true)
+	actualizar_indicadores.call_deferred()
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSFORM_CHANGED:
+		actualizar_indicadores()
 
 
 func _ajustar_textura_y_escala() -> void:
@@ -126,7 +129,7 @@ func _ajustar_textura_y_escala() -> void:
 func _process(_delta: float) -> void:
 	if esta_agarrado:
 		global_position = get_global_mouse_position()
-	actualizar_indicadores()
+		actualizar_indicadores()
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -156,6 +159,7 @@ func reiniciar_rotacion() -> void:
 
 func set_posicion_inicial(pos: Vector2) -> void:
 	global_position = pos + tamaño / 2
+	actualizar_indicadores()
 
 
 func agarrar() -> void:
@@ -178,6 +182,7 @@ func colocar(pos: Vector2i) -> void:
 	icono_nivel.z_index = 1
 	global_position = Vector2(pos) + tamaño / 2
 	remove_from_group("item_agarrado")
+	actualizar_indicadores()
 
 
 func guardar_en_slot() -> void:
@@ -203,7 +208,7 @@ func sacar_de_slot() -> void:
 
 
 func actualizar_indicadores() -> void:
-	if not is_node_ready() or data == null:
+	if not is_node_ready() or data == null or not visible:
 		return
 
 	var es_municion := data.tipo == ItemData.Tipo.MUNICION
@@ -216,8 +221,8 @@ func actualizar_indicadores() -> void:
 		tex_sup_izq = TEXTURAS_TIER[tier - 1]
 		tamano_sup_izq = TAMANIO_ICONO_TIER
 	else:
-		tex_sup_izq = ICONOS_CATEGORIA.get(data.categoria_icono, null)
-	
+		tex_sup_izq = data.obtener_icono_categoria()
+
 	var margen_sup_izq := MARGEN_ESQUINA_TIER if es_municion else MARGEN_ESQUINA_CATEGORIA
 
 	icono_categoria.texture = tex_sup_izq
