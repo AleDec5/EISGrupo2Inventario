@@ -176,7 +176,7 @@ func _candidatos(d: ItemData) -> Array[SlotEquipamiento]:
 
 
 func slot_para_equipar(d: ItemData) -> SlotEquipamiento:
-	if d.es_consumible():
+	if d.es_consumible() and not d.arma_secundaria:
 		return atajo_libre_para(d)
 	var candidatos := _candidatos(d)
 	for slot in candidatos:

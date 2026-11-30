@@ -2,7 +2,6 @@
 
 [ext_resource type="FontFile" uid="uid://clhyxjfp8aisp" path="res://Assets/UI/windows_command_prompt.ttf" id="1_5mj2t"]
 [ext_resource type="Script" uid="uid://ck1fgf41afti8" path="res://Menu/Scripts/modal_detalle_item.gd" id="1_w88dn"]
-[ext_resource type="Texture2D" uid="uid://b4dq442cmiakd" path="res://Assets/Items/Equipables/Armas/AK47.tres" id="3_5mj2t"]
 [ext_resource type="Texture2D" uid="uid://dtmy5w7oj0cjp" path="res://Assets/Items/Iconos/consumibles/consumible_habilidad.tres" id="3_rag8n"]
 [ext_resource type="Texture2D" uid="uid://mq6g0owwerk" path="res://Assets/Items/Iconos/tiers/violeta.tres" id="4_okay8"]
 [ext_resource type="Texture2D" uid="uid://dvixakys1s5jl" path="res://Assets/Items/Iconos/niveles/nivel_4.tres" id="5_rag8n"]
@@ -72,7 +71,6 @@ unique_name_in_owner = true
 custom_minimum_size = Vector2(128, 100)
 custom_maximum_size = Vector2(128, -1)
 layout_mode = 2
-texture = ExtResource("3_5mj2t")
 expand_mode = 1
 stretch_mode = 5
 

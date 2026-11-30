@@ -159,7 +159,7 @@ func _instanciar_label(texto: String) -> Label:
 
 func _formatear_tiempo(segundos_totales: float) -> String:
 	var total := int(ceilf(segundos_totales))
-	var minutos := total / 60
+	var minutos := floori(total / 60.0)
 	var segundos := total % 60
 	return "%02d:%02d" % [minutos, segundos]
 

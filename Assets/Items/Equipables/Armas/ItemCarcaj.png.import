@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ckxx6no81oi7q"
-path="res://.godot/imported/caja de municion explosiva_2x.png-f11e6ed7cdccb1734c10ac850a6cff44.ctex"
+uid="uid://bmu56jin0dxl2"
+path="res://.godot/imported/ItemCarcaj.png-57d5aeed3e706beeb51ba5a59760a8a3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Items/Equipables/Armas/caja de municion explosiva_2x.png"
-dest_files=["res://.godot/imported/caja de municion explosiva_2x.png-f11e6ed7cdccb1734c10ac850a6cff44.ctex"]
+source_file="res://Assets/Items/Equipables/Armas/ItemCarcaj.png"
+dest_files=["res://.godot/imported/ItemCarcaj.png-57d5aeed3e706beeb51ba5a59760a8a3.ctex"]
 
 [params]
 

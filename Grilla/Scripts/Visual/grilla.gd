@@ -82,7 +82,7 @@ func _estado_de(item: Node, bajo_el_mouse: Node) -> int:
 
 
 func _posicion_casilla(index: int) -> Vector2:
-	return Vector2((index % columns) * TAMAÑO_SLOT, (index / columns) * TAMAÑO_SLOT)
+	return Vector2((index % columns) * TAMAÑO_SLOT, floori(index / float(columns)) * TAMAÑO_SLOT)
 
 
 func _dibujar_marco(lienzo: CanvasItem, pos: Vector2, dims: Vector2i, estado: int) -> void:
@@ -115,7 +115,7 @@ func _dibujar_region(lienzo: CanvasItem, atlas: Texture2D, destino: Rect2, estad
 		origen = Vector2(estado * tamaño_cuadro.x, 0.0)
 	else:
 		tamaño_cuadro = atlas.get_size() / 2.0
-		origen = Vector2(estado % 2, estado / 2) * tamaño_cuadro
+		origen = Vector2(estado % 2, floori(estado / 2.0)) * tamaño_cuadro
 
 	lienzo.draw_texture_rect_region(atlas, destino, Rect2(origen, tamaño_cuadro))
 
@@ -160,7 +160,7 @@ func consumir_item(item: Node) -> void:
 
 
 func _soltar_item(item_agarrado: Node) -> void:
-	var punto = Vector2i(item_agarrado.ancla) + Vector2i.ONE * (TAMAÑO_SLOT / 2)
+	var punto = Vector2i(item_agarrado.ancla) + Vector2i.ONE * floori(TAMAÑO_SLOT / 2.0)
 	var index = get_index_casilla_desde_coordenadas(punto)
 	if index == -1:
 		return
@@ -270,13 +270,13 @@ func get_index_casilla_desde_coordenadas(coordenadas: Vector2i) -> int:
 	var local = coordenadas - Vector2i(global_position)
 	if local.x < 0 or local.y < 0:
 		return -1
-	var casilla = local / TAMAÑO_SLOT
+	var casilla = Vector2i(Vector2(local) / float(TAMAÑO_SLOT))
 	if casilla.x >= columns or casilla.y >= dimensiones.y:
 		return -1
 	return casilla.x + casilla.y * columns
 
 
 func get_coordenadas_desde_index_casilla(index: int) -> Vector2i:
-	var fila = index / columns
+	var fila = floori(index / float(columns))
 	var columna = index % columns
 	return Vector2i(global_position) + Vector2i(columna * TAMAÑO_SLOT, fila * TAMAÑO_SLOT)
