@@ -123,7 +123,7 @@ func _obtener_debug_arma() -> ItemData:
 		_debug_arma = ItemData.new()
 		_debug_arma.nombre = "Espada Debug"
 		_debug_arma.tipo = ItemData.Tipo.ARMA
-		_debug_arma.texture = preload("res://Assets/Items/Equipables/Armas/EspadaDeSangre.tres")
+		_debug_arma.texture = preload("res://Assets/Items/Equipables/Armas/ItemEspadaSangre.png")
 		_debug_arma.dimensiones = Vector2i(1, 2)
 		_debug_arma.categoria_icono = ItemData.CategoriaIcono.ARMA_MELEE
 		_debug_arma.nivel = 1

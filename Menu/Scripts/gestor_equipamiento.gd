@@ -343,7 +343,7 @@ func _candidatos(d: ItemData) -> Array[SlotEquipamiento]:
 
 
 func slot_para_equipar(d: ItemData) -> SlotEquipamiento:
-	if d.es_consumible():
+	if d.es_consumible() and not d.arma_secundaria:
 		return atajo_libre_para(d)
 	var candidatos := _candidatos(d)
 	for slot in candidatos:
@@ -415,6 +415,7 @@ func poner_en_atajo(item: Node, slot: SlotEquipamiento = null) -> bool:
 	if item.esta_agarrado and not _grilla().devolver_item(item):
 		return false
 	slot.poner_atajo(item.data)
+	Sonido.reproducir(Sonido.SFX.SOLTAR)
 	return true
 
 
@@ -429,12 +430,14 @@ func _equipar_en_slot(slot: SlotEquipamiento, item: Node) -> bool:
 		grilla.intentar_agregar_item_data(ocupante)
 	item.guardar_en_slot()
 	slot.poner_item(item)
+	Sonido.reproducir(Sonido.SFX.SOLTAR)
 	return true
 
 
 func desequipar(slot: SlotEquipamiento) -> bool:
 	if slot.item == null:
 		slot.vaciar()
+		Sonido.reproducir(Sonido.SFX.CANCELAR)
 		return true
 	var item = slot.item
 	var grilla = _grilla()
@@ -443,6 +446,7 @@ func desequipar(slot: SlotEquipamiento) -> bool:
 	slot.vaciar()
 	item.sacar_de_slot()
 	grilla.intentar_agregar_item_data(item)
+	Sonido.reproducir(Sonido.SFX.CANCELAR)
 	return true
 
 
@@ -454,3 +458,4 @@ func agarrar_de_slot(slot: SlotEquipamiento) -> void:
 	item.sacar_de_slot()
 	item.set_meta("casilla_origen", -1)
 	item.agarrar()
+	Sonido.reproducir(Sonido.SFX.CLICK_1)

@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://dkxet1fa1eshl"]
+
+[ext_resource type="FontFile" uid="uid://clhyxjfp8aisp" path="res://Assets/UI/windows_command_prompt.ttf" id="1_5mj2t"]
+[ext_resource type="Script" uid="uid://ck1fgf41afti8" path="res://Menu/Scripts/modal_detalle_item.gd" id="1_w88dn"]
+[ext_resource type="Texture2D" uid="uid://dtmy5w7oj0cjp" path="res://Assets/Items/Iconos/consumibles/consumible_habilidad.tres" id="3_rag8n"]
+[ext_resource type="Texture2D" uid="uid://mq6g0owwerk" path="res://Assets/Items/Iconos/tiers/violeta.tres" id="4_okay8"]
+[ext_resource type="Texture2D" uid="uid://dvixakys1s5jl" path="res://Assets/Items/Iconos/niveles/nivel_4.tres" id="5_rag8n"]
+
+[sub_resource type="Theme" id="Theme_r1lwp"]
+default_font = ExtResource("1_5mj2t")
+default_font_size = 18
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iaubb"]
+bg_color = Color(0.23529412, 0.17254902, 0.40784314, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.5686275, 0.3019608, 0.81960785, 1)
+
+[node name="ModalDetalleItem" type="PanelContainer" unique_id=235522348]
+custom_minimum_size = Vector2(360, 200)
+custom_maximum_size = Vector2(360, 200)
+offset_right = 48.0
+offset_bottom = 63.0
+theme = SubResource("Theme_r1lwp")
+theme_override_styles/panel = SubResource("StyleBoxFlat_iaubb")
+script = ExtResource("1_w88dn")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1030289180]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1905474355]
+layout_mode = 2
+
+[node name="ContenedorIconoCategoria" type="MarginContainer" parent="MarginContainer/VBoxContainer" unique_id=226989505]
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+theme_override_constants/margin_left = -10
+theme_override_constants/margin_top = -10
+
+[node name="IconoCategoria" type="TextureRect" parent="MarginContainer/VBoxContainer/ContenedorIconoCategoria" unique_id=884666801]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 36)
+custom_maximum_size = Vector2(36, 36)
+layout_mode = 2
+texture = ExtResource("3_rag8n")
+
+[node name="ContenedorIconoTier" type="MarginContainer" parent="MarginContainer/VBoxContainer" unique_id=1993052849]
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+
+[node name="IconoTier" type="TextureRect" parent="MarginContainer/VBoxContainer/ContenedorIconoTier" unique_id=1335746074]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(20, 20)
+custom_maximum_size = Vector2(20, 20)
+layout_mode = 2
+texture = ExtResource("4_okay8")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=2076858165]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 10
+
+[node name="IconoItem" type="TextureRect" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=518908418]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(128, 100)
+custom_maximum_size = Vector2(128, -1)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer" unique_id=1527341650]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="LabelNombre" type="Label" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1799862182]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Arma de prueba"
+uppercase = true
+
+[node name="ContenedorStats" type="VBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1844040085]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ContenedorNiveLBotones" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=306514109]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Nivel" type="TextureRect" parent="MarginContainer/VBoxContainer/ContenedorNiveLBotones" unique_id=1607561900]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 36)
+layout_mode = 2
+size_flags_horizontal = 2
+texture = ExtResource("5_rag8n")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BarraBotones" type="HBoxContainer" parent="MarginContainer/VBoxContainer/ContenedorNiveLBotones" unique_id=730249615]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 10
+theme_override_constants/separation = 8
+alignment = 2
+
+[node name="BtnVolver" type="Button" parent="MarginContainer/VBoxContainer/ContenedorNiveLBotones/BarraBotones" unique_id=1326997940]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 0)
+custom_maximum_size = Vector2(-1, 20)
+layout_mode = 2
+size_flags_vertical = 8
+text = "Volver"
+
+[node name="BtnEquipar" type="Button" parent="MarginContainer/VBoxContainer/ContenedorNiveLBotones/BarraBotones" unique_id=1174198338]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 0)
+custom_maximum_size = Vector2(-1, 20)
+layout_mode = 2
+size_flags_vertical = 8
+text = "Equipar"
+
+[node name="BtnUsar" type="Button" parent="MarginContainer/VBoxContainer/ContenedorNiveLBotones/BarraBotones" unique_id=2056379790]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 0)
+custom_maximum_size = Vector2(-1, 20)
+layout_mode = 2
+size_flags_vertical = 8
+text = "Usar"
