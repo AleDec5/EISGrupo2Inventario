@@ -2,10 +2,10 @@ class_name ItemGrilla
 extends Sprite2D
 
 const TEXTURAS_NIVEL: Array[Texture2D] = [
-	preload("res://Assets/Items/Iconos/niveles/nivel_1.tres"),
-	preload("res://Assets/Items/Iconos/niveles/nivel_2.tres"),
-	preload("res://Assets/Items/Iconos/niveles/nivel_3.tres"),
-	preload("res://Assets/Items/Iconos/niveles/nivel_4.tres"),
+	preload("res://Assets/Items/Iconos/niveles/Nivel1.png"),
+	preload("res://Assets/Items/Iconos/niveles/Nivel2.png"),
+	preload("res://Assets/Items/Iconos/niveles/Nivel3.png"),
+	preload("res://Assets/Items/Iconos/niveles/Nivel4.png"),
 ]
 
 const ICONO_MUNICION: Texture2D = preload("res://Assets/Items/Iconos/tiers/naranja.tres")

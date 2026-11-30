@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://ck1fgf41afti8" path="res://Menu/Scripts/modal_detalle_item.gd" id="1_w88dn"]
 [ext_resource type="Texture2D" uid="uid://dtmy5w7oj0cjp" path="res://Assets/Items/Iconos/consumibles/consumible_habilidad.tres" id="3_rag8n"]
 [ext_resource type="Texture2D" uid="uid://mq6g0owwerk" path="res://Assets/Items/Iconos/tiers/violeta.tres" id="4_okay8"]
-[ext_resource type="Texture2D" uid="uid://dvixakys1s5jl" path="res://Assets/Items/Iconos/niveles/nivel_4.tres" id="5_rag8n"]
+[ext_resource type="Texture2D" uid="uid://d1waq3qqurkiq" path="res://Assets/Items/Iconos/niveles/Nivel4.png" id="5_rag8n"]
 
 [sub_resource type="Theme" id="Theme_r1lwp"]
 default_font = ExtResource("1_5mj2t")
