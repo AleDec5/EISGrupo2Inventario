@@ -2,40 +2,356 @@
 
 [ext_resource type="Script" uid="uid://dju8l5ghc06f2" path="res://Grilla/Scripts/Visual/inventario.gd" id="1_efp76"]
 [ext_resource type="Script" uid="uid://cp05ixukuenfp" path="res://Grilla/Scripts/Visual/grilla.gd" id="1_fq7lf"]
-[ext_resource type="PackedScene" uid="uid://c8y2ce3kqchib" path="res://Grilla/Objetos/casilla.tscn" id="2_0a3j7"]
 [ext_resource type="PackedScene" uid="uid://ck5a8xg7to7c2" path="res://Grilla/Objetos/item.tscn" id="2_fq556"]
 [ext_resource type="Script" uid="uid://x0iaucbqh0di" path="res://Grilla/Scripts/Datos/item_data.gd" id="2_rf6od"]
-[ext_resource type="Texture2D" uid="uid://cedlxvu4ewphr" path="res://Grilla/Assets/ItemOrange.png" id="3_egqu4"]
+[ext_resource type="Texture2D" uid="uid://863f2xr1o4ok" path="res://Assets/Items/Equipables/Armas/ItemCajaMunicion.png" id="3_a2q78"]
+[ext_resource type="Texture2D" uid="uid://d1w700mlcytki" path="res://Grilla/Assets/ItemRed.png" id="3_fyf55"]
 [ext_resource type="Texture2D" uid="uid://li0nllsmjtjq" path="res://Grilla/Assets/ItemGreen.png" id="4_s6ksn"]
-[ext_resource type="Texture2D" uid="uid://0sno1oi6ly57" path="res://Grilla/Assets/ItemPurple.png" id="5_8icrg"]
-[ext_resource type="Texture2D" uid="uid://cw5d8287sq6a8" path="res://Grilla/Assets/ItemPink.png" id="6_qxa1s"]
+[ext_resource type="Texture2D" uid="uid://dvqbacqivb4ig" path="res://Assets/Personaje/Armas/EspadaRoja.png" id="3_8bqdx"]
+[ext_resource type="Texture2D" uid="uid://863f2xr1o4ok" path="res://Assets/Items/Equipables/Armas/ItemCajaMunicion.png" id="3_m0snj"]
+[ext_resource type="Texture2D" uid="uid://cvxtw2rrhskr" path="res://Assets/Personaje/Armas/Pistola.png" id="5_eo6bj"]
+[ext_resource type="Texture2D" uid="uid://d07q70sysf3k3" path="res://Assets/Items/Consumibles/pocion_fantasmal.tres" id="7_trhmw"]
+[ext_resource type="Texture2D" uid="uid://dhfw63k1sdqn7" path="res://Assets/Items/Consumibles/pocion_haloween.tres" id="8_gpstx"]
+[ext_resource type="Texture2D" uid="uid://nv2brvt2up13" path="res://Assets/Items/Consumibles/caramelos.tres" id="9_4v8t0"]
+[ext_resource type="Texture2D" uid="uid://d0lps773gc8l" path="res://Assets/Items/Consumibles/pocion_murcielago.tres" id="10_eo6bj"]
+[ext_resource type="Texture2D" uid="uid://bxxhav3wgxv6w" path="res://Assets/Items/Equipables/Armas/ItemEspadaSangre.png" id="11_gvyhe"]
+[ext_resource type="Texture2D" uid="uid://chgyskrq8gds0" path="res://Assets/Items/Consumibles/bolsa_caramelos.tres" id="11_trhmw"]
+[ext_resource type="Texture2D" uid="uid://cu53t1ikgqmev" path="res://Assets/Items/Equipables/Armas/ItemM9.png" id="13_a2q78"]
+[ext_resource type="Texture2D" uid="uid://bq547q34vfic2" path="res://Assets/Personaje/Armas/AK47.png" id="13_h0mok"]
+[ext_resource type="Texture2D" uid="uid://b33awao6vr1l8" path="res://Assets/Items/Equipables/Armas/ItemAK47.png" id="15_80mon"]
+[ext_resource type="Texture2D" uid="uid://bwkll1ekbnljt" path="res://Assets/Personaje/Armas/EspadaDoble.png" id="15_b0rd3"]
+[ext_resource type="Texture2D" uid="uid://dsxqop0203y7" path="res://Assets/Personaje/Armas/Arco.png" id="16_b0rd3"]
+[ext_resource type="Texture2D" uid="uid://b2h2dodtl1oo1" path="res://Assets/Items/Consumibles/pocion_dracula.tres" id="17_bixgc"]
+[ext_resource type="Texture2D" uid="uid://o50ysjcakqbf" path="res://Assets/Items/Equipables/Armas/ItemDagas.png" id="17_nq47d"]
+[ext_resource type="Texture2D" uid="uid://bkjycu3ovdvly" path="res://Assets/Personaje/Ropa/Sombrero1.png" id="18_gpstx"]
+[ext_resource type="Texture2D" uid="uid://bvrdse3cj8moi" path="res://Assets/Personaje/Ropa/Pantalon2.png" id="19_4v8t0"]
+[ext_resource type="Texture2D" uid="uid://chhtdhovjyt6o" path="res://Assets/Items/Equipables/Armas/ItemArco.png" id="19_jtu78"]
+[ext_resource type="Texture2D" uid="uid://5ttdnskpsvc8" path="res://Assets/Personaje/Ropa/Remera1.png" id="19_rwnsa"]
+[ext_resource type="Texture2D" uid="uid://bmu56jin0dxl2" path="res://Assets/Items/Equipables/Armas/ItemCarcaj.png" id="20_fspxm"]
+[ext_resource type="Texture2D" uid="uid://bq28ca2vwoufv" path="res://Assets/Personaje/Ropa/Botas1.png" id="21_kpfqr"]
+[ext_resource type="Texture2D" uid="uid://doyoe7v3tygp0" path="res://Assets/Items/Equipables/Ropa/ItemRemera1.png" id="22_gvyhe"]
+[ext_resource type="Texture2D" uid="uid://ydxnr4skulf1" path="res://Assets/Items/Equipables/Ropa/Botas.tres" id="24_gvyhe"]
+[ext_resource type="Texture2D" uid="uid://b3apttqw3sto4" path="res://Assets/Items/Equipables/Ropa/Gorro.tres" id="26_a2q78"]
+[ext_resource type="Texture2D" uid="uid://duoma6e2s4qss" path="res://Assets/Items/Equipables/Ropa/ItemPantalon2.png" id="28_gvyhe"]
+[ext_resource type="Texture2D" uid="uid://dffhgr5ejhvft" path="res://Assets/Items/Equipables/Accesorios/vida-anillo.png" id="29_a2q78"]
+[ext_resource type="Texture2D" uid="uid://cbo2yw0xnp13v" path="res://Assets/Items/Equipables/Accesorios/collar-dientes.png" id="30_a2q78"]
+[ext_resource type="Texture2D" uid="uid://b3vq1suu1ko7y" path="res://Assets/Items/Equipables/Accesorios/collar-corazon.png" id="31_80mon"]
+[ext_resource type="Texture2D" uid="uid://bov0v44t4ck52" path="res://Assets/Items/Equipables/Accesorios/libroMaldito.tres" id="31_m0snj"]
+[ext_resource type="Texture2D" uid="uid://bjxvui85ip638" path="res://Assets/Items/Equipables/Armas/ItemCajaMunicionExplosiva.png" id="33_2yyts"]
 
-[sub_resource type="Resource" id="Resource_rf6od"]
-script = ExtResource("2_rf6od")
-nombre = "OrangeItem"
-texture = ExtResource("3_egqu4")
-dimensiones = Vector2i(2, 1)
-metadata/_custom_type_script = "uid://x0iaucbqh0di"
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_g4a5h"]
 
-[sub_resource type="Resource" id="Resource_egqu4"]
+[sub_resource type="Resource" id="Resource_p1rba"]
 script = ExtResource("2_rf6od")
-nombre = "GreenItem"
-texture = ExtResource("4_s6ksn")
-dimensiones = Vector2i(4, 2)
+nombre = "Balas 9mm"
+descripcion = "16 balas de pistola."
+tipo = 9
+texture = ExtResource("3_m0snj")
+stackeable = true
+cantidad_inicial = 18
+dano = 10.0
+calibre = "Pistola"
 metadata/_custom_type_script = "uid://x0iaucbqh0di"
 
 [sub_resource type="Resource" id="Resource_auoqk"]
 script = ExtResource("2_rf6od")
-nombre = "PurpleItem"
-texture = ExtResource("5_8icrg")
-dimensiones = Vector2i(2, 5)
+nombre = "Pocion Fantasmal"
+descripcion = "Aplica invisibilidad por 3 segundos al consumirla."
+tipo = 6
+categoria_icono = 3
+texture = ExtResource("7_trhmw")
+textura_personaje = ExtResource("7_trhmw")
+stackeable = true
+cantidad_inicial = 5
+duracion_efecto = 3.0
+efecto_especial = "Invisibilidad"
 metadata/_custom_type_script = "uid://x0iaucbqh0di"
 
 [sub_resource type="Resource" id="Resource_s6ksn"]
 script = ExtResource("2_rf6od")
-nombre = "PinkItem"
-texture = ExtResource("6_qxa1s")
+nombre = "Poción Halloween"
+descripcion = "Arrojable. Al impactar aplica un área de 4mts de diámetro que ralentiza a los enemigos un 50% de su velocidad."
+tipo = 6
+categoria_icono = 3
+texture = ExtResource("8_gpstx")
+stackeable = true
+cantidad_inicial = 7
+arma_secundaria = true
+alcance = 5.0
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_qxa1s"]
+script = ExtResource("2_rf6od")
+nombre = "Caramelos"
+descripcion = "Cura +15HP de salúd perdida"
+tipo = 6
+categoria_icono = 4
+texture = ExtResource("9_4v8t0")
+stackeable = true
+cantidad_inicial = 10
+cura_instantanea = 15
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_w8k61"]
+script = ExtResource("2_rf6od")
+nombre = "Poción Murciélago"
+descripcion = "Permite saltar de vuelta en el aire durante 20 segundos."
+tipo = 6
+categoria_icono = 3
+texture = ExtResource("10_eo6bj")
+stackeable = true
+cantidad_maxima = 8
+cantidad_inicial = 4
+duracion_efecto = 20.0
+efecto_especial = "Doble Salto"
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_i8sdb"]
+script = ExtResource("2_rf6od")
+nombre = "Elixir de Drácula"
+descripcion = "Cura +20HP durante 2 segundos."
+tipo = 6
+categoria_icono = 4
+texture = ExtResource("17_bixgc")
+stackeable = true
+cantidad_maxima = 8
+cantidad_inicial = 3
+regen_por_segundo = 20
+duracion_efecto = 2.0
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_0lisf"]
+script = ExtResource("2_rf6od")
+nombre = "Bolsa de Caramelos"
+descripcion = "Cura +80HP de salúd perdida"
+tipo = 6
+categoria_icono = 5
 dimensiones = Vector2i(2, 2)
+texture = ExtResource("11_trhmw")
+cantidad_maxima = 8
+cura_instantanea = 80
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_rf6od"]
+script = ExtResource("2_rf6od")
+nombre = "Espada Sangrienta"
+descripcion = "Roba 5% del daño realizado a un enemigo, en forma de curación instantanea."
+tipo = 1
+categoria_icono = 2
+dimensiones = Vector2i(1, 2)
+texture = ExtResource("11_gvyhe")
+textura_personaje = ExtResource("3_8bqdx")
+nivel = 4
+opciones_descripcion = Array[String](["Usar", "Mover"])
+dano = 20.0
+dps = 53.0
+alcance = 2.0
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_egqu4"]
+script = ExtResource("2_rf6od")
+nombre = "Pistola"
+descripcion = "Pistola 9mm. Capacidad de cargador: 9 balas."
+tipo = 1
+categoria_icono = 1
+dimensiones = Vector2i(2, 1)
+texture = ExtResource("13_a2q78")
+textura_personaje = ExtResource("5_eo6bj")
+tier = 3
+dano = 10.0
+dps = 10.0
+disparos_por_segundo = 1.0
+capacidad_cargador = 9
+calibre = "Pistola"
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_d5d12"]
+script = ExtResource("2_rf6od")
+nombre = "Rifle de Asalto"
+descripcion = "Rifle de asalto AK-47."
+tipo = 1
+categoria_icono = 1
+dimensiones = Vector2i(2, 1)
+texture = ExtResource("15_80mon")
+textura_personaje = ExtResource("13_h0mok")
+dano = 20.0
+dps = 60.0
+disparos_por_segundo = 3.0
+capacidad_cargador = 30
+calibre = "Rifle"
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_tgggm"]
+script = ExtResource("2_rf6od")
+nombre = "Dagas"
+descripcion = "2 dagas de plata, equipamiento estándar de los cazadores de monstruos."
+tipo = 1
+categoria_icono = 2
+dimensiones = Vector2i(2, 1)
+texture = ExtResource("17_nq47d")
+textura_personaje = ExtResource("15_b0rd3")
+dano = 5.0
+dps = 20.0
+alcance = 1.0
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_o3kor"]
+script = ExtResource("2_rf6od")
+nombre = "Arco"
+descripcion = "Arco"
+tipo = 1
+categoria_icono = 1
+dimensiones = Vector2i(1, 2)
+texture = ExtResource("19_jtu78")
+textura_personaje = ExtResource("16_b0rd3")
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_ne8bb"]
+script = ExtResource("2_rf6od")
+nombre = "Flechas"
+descripcion = "8 flechas"
+tipo = 9
+texture = ExtResource("20_fspxm")
+stackeable = true
+cantidad_maxima = 8
+cantidad_inicial = 7
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_8iw6o"]
+script = ExtResource("2_rf6od")
+nombre = "Remera"
+descripcion = "Una simple remera."
+tipo = 4
+categoria_icono = 6
+dimensiones = Vector2i(2, 2)
+texture = ExtResource("22_gvyhe")
+textura_personaje = ExtResource("19_rwnsa")
+mod_resistencia = 5.0
+mod_defensa = 1.0
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_8bqdx"]
+script = ExtResource("2_rf6od")
+nombre = "Botas de cuero"
+descripcion = "Confiables botas de cuero, aptas para todo tipo de terreno."
+tipo = 2
+categoria_icono = 6
+texture = ExtResource("24_gvyhe")
+textura_personaje = ExtResource("21_kpfqr")
+mod_hp = 5.0
+mod_resistencia = 20.0
+mod_defensa = 10.0
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_eo6bj"]
+script = ExtResource("2_rf6od")
+nombre = "Mi sombrero"
+descripcion = "\"¡Pero se me ve bien!\""
+tipo = 5
+categoria_icono = 6
+dimensiones = Vector2i(2, 1)
+texture = ExtResource("26_a2q78")
+textura_personaje = ExtResource("18_gpstx")
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_trhmw"]
+script = ExtResource("2_rf6od")
+nombre = "Pantalones"
+descripcion = "Unos simples pantalones."
+tipo = 3
+categoria_icono = 6
+dimensiones = Vector2i(1, 2)
+texture = ExtResource("28_gvyhe")
+textura_personaje = ExtResource("19_4v8t0")
+mod_hp = 1.0
+mod_resistencia = 5.0
+mod_defensa = 1.0
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_gpstx"]
+script = ExtResource("2_rf6od")
+nombre = "Anillo Verde"
+descripcion = "(Anillo Dorado)
+Anillo dorado perteneciente a una criatura muy antigua. Cientos de años después, todavía se siente caliente al tacto. +100HP máxima."
+tipo = 7
+categoria_icono = 6
+texture = ExtResource("29_a2q78")
+mod_hp = 100.0
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_o8qx6"]
+script = ExtResource("2_rf6od")
+nombre = "Pulsera dentada"
+descripcion = "Aplica +15 de daño a cada golpe con un arma cuerpo a cuerpo."
+tipo = 7
+categoria_icono = 6
+texture = ExtResource("30_a2q78")
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_1iarf"]
+script = ExtResource("2_rf6od")
+nombre = "Collar de corazón"
+descripcion = "Resguarda una porción de la esencia vital de su usuario. Al recibir un daño fatal, se destruye y cura +50HP instantaneamente."
+tipo = 7
+categoria_icono = 6
+texture = ExtResource("31_80mon")
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_pn52p"]
+script = ExtResource("2_rf6od")
+nombre = "Libro maldito"
+descripcion = "Escrito en el lenguaje perdido de un reino que jamas existió. Resiliencia Infernal: cada vez que recibís daño, recuperás un 12% del daño recibido en forma de regeneración, durante 3 segundos."
+tipo = 7
+categoria_icono = 6
+dimensiones = Vector2i(2, 2)
+texture = ExtResource("31_m0snj")
+mod_velocidad = -5.0
+mod_resistencia = -20.0
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_4v8t0"]
+script = ExtResource("2_rf6od")
+nombre = "Munición explosiva"
+descripcion = "Explota al impactar. La explosión hace un daño extra equivalente al 10% del daño base de la bala."
+tipo = 9
+texture = ExtResource("33_2yyts")
+stackeable = true
+cantidad_inicial = 9
+calibre = "Rifle"
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_4vqr3"]
+script = ExtResource("2_rf6od")
+nombre = "Munición venenosa"
+descripcion = "Envenena al enemigo durante 3 segundos, ralentizándolo su velocidad en un 50%, y dañándolo por segundo por el 5% de su vida máxima. El efecto no se acumula, y cada bala reinicia la duración."
+tipo = 9
+texture = ExtResource("4_s6ksn")
+stackeable = true
+cantidad_inicial = 7
+calibre = "Rifle"
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_m86do"]
+script = ExtResource("2_rf6od")
+nombre = "Munición incendiaria"
+descripcion = "Envuelve en llamas al objetivo durante 4 segundos. La quemadura causa en el enemigo una reducción del 25% de su daño, reduce en 30% su defensa, y lo daña por el 2% de su vida actual por segundo. El DPS es acumulable (5 stacks máximo). Cada bala aumenta en un 10% la duración del efecto."
+tipo = 9
+texture = ExtResource("3_fyf55")
+stackeable = true
+cantidad_inicial = 5
+calibre = "Rifle"
+metadata/_custom_type_script = "uid://x0iaucbqh0di"
+
+[sub_resource type="Resource" id="Resource_n0rml"]
+script = ExtResource("2_rf6od")
+nombre = "Munición normal"
+descripcion = "Munición estándar de fusil. Sin efectos especiales."
+tipo = 9
+texture = ExtResource("3_a2q78")
+stackeable = true
+cantidad_inicial = 12
+dano = 20.0
+calibre = "Rifle"
 metadata/_custom_type_script = "uid://x0iaucbqh0di"
 
 [node name="InventarioGrilla" type="Control" unique_id=639028448]
@@ -49,10 +365,12 @@ grow_vertical = 2
 [node name="Inventario" type="PanelContainer" parent="." unique_id=228304042]
 unique_name_in_owner = true
 layout_mode = 0
-offset_right = 40.0
+offset_left = 30.0
+offset_right = 70.0
 offset_bottom = 40.0
+theme_override_styles/panel = SubResource("StyleBoxEmpty_g4a5h")
 script = ExtResource("1_efp76")
-items = Array[ExtResource("2_rf6od")]([SubResource("Resource_rf6od"), SubResource("Resource_egqu4"), SubResource("Resource_auoqk"), SubResource("Resource_s6ksn")])
+items = Array[ExtResource("2_rf6od")]([SubResource("Resource_p1rba"), SubResource("Resource_auoqk"), SubResource("Resource_s6ksn"), SubResource("Resource_qxa1s"), SubResource("Resource_w8k61"), SubResource("Resource_i8sdb"), SubResource("Resource_0lisf"), SubResource("Resource_rf6od"), SubResource("Resource_egqu4"), SubResource("Resource_d5d12"), SubResource("Resource_tgggm"), SubResource("Resource_o3kor"), SubResource("Resource_ne8bb"), SubResource("Resource_8iw6o"), SubResource("Resource_8bqdx"), SubResource("Resource_eo6bj"), SubResource("Resource_trhmw"), SubResource("Resource_gpstx"), SubResource("Resource_o8qx6"), SubResource("Resource_1iarf"), SubResource("Resource_pn52p"), SubResource("Resource_4v8t0"), SubResource("Resource_4vqr3"), SubResource("Resource_m86do"), SubResource("Resource_n0rml")])
 item_scene = ExtResource("2_fq556")
 
 [node name="Grilla" type="GridContainer" parent="Inventario" unique_id=662261994]
@@ -61,5 +379,4 @@ layout_mode = 2
 theme_override_constants/h_separation = 0
 theme_override_constants/v_separation = 0
 script = ExtResource("1_fq7lf")
-casilla_scene = ExtResource("2_0a3j7")
-dimensiones = Vector2i(5, 15)
+dimensiones = Vector2i(8, 6)

@@ -1,0 +1,298 @@
+[gd_scene format=3 uid="uid://b82yuyoqdr7m1"]
+
+[ext_resource type="Script" uid="uid://cuh6ld7x26tl" path="res://Menu/Scripts/gestor_equipamiento.gd" id="1_gestor"]
+[ext_resource type="Texture2D" uid="uid://c6y6ibubc0bx5" path="res://Assets/UI/iconos inventario/botella.png" id="2_50mke"]
+[ext_resource type="Script" uid="uid://bxdq36nd2cy0d" path="res://Menu/Scripts/slot_equipamiento.gd" id="2_slot"]
+[ext_resource type="Texture2D" uid="uid://nucw2m4p80cc" path="res://Assets/UI/iconos inventario/Under.png" id="3_1vy64"]
+[ext_resource type="Texture2D" uid="uid://cpfimtd5f3is6" path="res://Assets/UI/iconos inventario/Over.png" id="4_ixffu"]
+[ext_resource type="Texture2D" uid="uid://cjq6ey0xwn0nd" path="res://Assets/UI/iconos inventario/CasillaAnillo.png" id="4_x1idg"]
+[ext_resource type="Script" uid="uid://bwh73apulahp8" path="res://Assets/UI/BarraSalud.gd" id="5_ixffu"]
+[ext_resource type="Texture2D" uid="uid://dp48gwccm75b0" path="res://Assets/UI/iconos inventario/Progress.png" id="5_kvs7e"]
+[ext_resource type="Texture2D" uid="uid://b0eqcd64v7cfr" path="res://Assets/Personaje/Vacio.png" id="5_rvkho"]
+[ext_resource type="Texture2D" uid="uid://dt13432vukqsl" path="res://Assets/UI/iconos inventario/CasillasSombrero.png" id="9_rvkho"]
+[ext_resource type="Texture2D" uid="uid://1adh3j7bt1uu" path="res://Assets/UI/iconos inventario/CasillaRemera.png" id="10_50mke"]
+[ext_resource type="Texture2D" uid="uid://ryehb1655mmx" path="res://Assets/UI/iconos inventario/CasillaPantalon.png" id="11_x1idg"]
+[ext_resource type="Texture2D" uid="uid://ct8vrmife6bjs" path="res://Assets/UI/iconos inventario/CasillaBotas.png" id="12_bgpit"]
+[ext_resource type="Texture2D" uid="uid://dsuw0uq42fyob" path="res://Assets/UI/iconos inventario/CasillaPistola.png" id="13_fw6gt"]
+[ext_resource type="Texture2D" uid="uid://b3su7srdalhiy" path="res://Assets/UI/iconos inventario/Cuchillo.png" id="15_bgpit"]
+
+[node name="MarginContainer" type="MarginContainer" unique_id=1831596708]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_gestor")
+
+[node name="Equipamiento" type="HBoxContainer" parent="." unique_id=174177239]
+visible = false
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="OjetosEnSuVisual" type="VBoxContainer" parent="Equipamiento" unique_id=16472327]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="ColorRect" type="ColorRect" parent="Equipamiento/OjetosEnSuVisual" unique_id=814560803]
+custom_minimum_size = Vector2(48, 48)
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ColorRect2" type="ColorRect" parent="Equipamiento/OjetosEnSuVisual" unique_id=1474289950]
+custom_minimum_size = Vector2(48, 48)
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ColorRect3" type="ColorRect" parent="Equipamiento/OjetosEnSuVisual" unique_id=1268611056]
+custom_minimum_size = Vector2(48, 48)
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="ColorRect4" type="ColorRect" parent="Equipamiento/OjetosEnSuVisual" unique_id=720705245]
+custom_minimum_size = Vector2(48, 48)
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="Spacer" type="Control" parent="Equipamiento/OjetosEnSuVisual" unique_id=429543054]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+
+[node name="ColorRect5" type="ColorRect" parent="Equipamiento/OjetosEnSuVisual" unique_id=1323146146]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="PersonajeYArma" type="VBoxContainer" parent="Equipamiento" unique_id=545263222]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="ColorRect" type="ColorRect" parent="Equipamiento/PersonajeYArma" unique_id=1524786562]
+custom_minimum_size = Vector2(200, 350)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="Equipamiento/PersonajeYArma" unique_id=39995183]
+custom_minimum_size = Vector2(200, 100)
+layout_mode = 2
+
+[node name="IndumentariaMC" type="MarginContainer" parent="Equipamiento" unique_id=292497473]
+layout_mode = 2
+
+[node name="Indumentaria" type="VBoxContainer" parent="Equipamiento/IndumentariaMC" unique_id=1930060612]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="ColorRect" type="ColorRect" parent="Equipamiento/IndumentariaMC/Indumentaria" unique_id=117117397]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="ColorRect2" type="ColorRect" parent="Equipamiento/IndumentariaMC/Indumentaria" unique_id=1972552722]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="ColorRect3" type="ColorRect" parent="Equipamiento/IndumentariaMC/Indumentaria" unique_id=305674595]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="ColorRect4" type="ColorRect" parent="Equipamiento/IndumentariaMC/Indumentaria" unique_id=135056965]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+
+[node name="Equipamiento2" type="GridContainer" parent="." unique_id=987064877]
+layout_mode = 2
+theme_override_constants/h_separation = 15
+theme_override_constants/v_separation = 15
+columns = 3
+
+[node name="OjetosEnSuVisual" type="VBoxContainer" parent="Equipamiento2" unique_id=1856172683]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 10
+
+[node name="SlotItem1" type="TextureRect" parent="Equipamiento2/OjetosEnSuVisual" unique_id=502584379]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("2_50mke")
+script = ExtResource("2_slot")
+
+[node name="SlotItem2" type="TextureRect" parent="Equipamiento2/OjetosEnSuVisual" unique_id=1938960946]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("2_50mke")
+script = ExtResource("2_slot")
+
+[node name="SlotItem3" type="TextureRect" parent="Equipamiento2/OjetosEnSuVisual" unique_id=1255866176]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("2_50mke")
+script = ExtResource("2_slot")
+
+[node name="SlotItem4" type="TextureRect" parent="Equipamiento2/OjetosEnSuVisual" unique_id=1643156723]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("2_50mke")
+script = ExtResource("2_slot")
+
+[node name="Spacer" type="Control" parent="Equipamiento2/OjetosEnSuVisual" unique_id=1355139987]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="SlotConsumible1" type="TextureRect" parent="Equipamiento2/OjetosEnSuVisual" unique_id=1918949010]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("4_x1idg")
+script = ExtResource("2_slot")
+rol = 1
+
+[node name="SlotConsumible2" type="TextureRect" parent="Equipamiento2/OjetosEnSuVisual" unique_id=1319567610]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+custom_maximum_size = Vector2(48, 48)
+layout_mode = 2
+size_flags_horizontal = 4
+texture = ExtResource("4_x1idg")
+script = ExtResource("2_slot")
+rol = 1
+
+[node name="PersonajeYSalud" type="VBoxContainer" parent="Equipamiento2" unique_id=2114307509]
+layout_mode = 2
+theme_override_constants/separation = -7
+
+[node name="ContenerdorPersonaje" type="PanelContainer" parent="Equipamiento2/PersonajeYSalud" unique_id=1080008356]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Personaje" type="TextureRect" parent="Equipamiento2/PersonajeYSalud/ContenerdorPersonaje" unique_id=1636592390]
+layout_mode = 2
+offset_transform_scale = Vector2(0.9, 0.9)
+texture = ExtResource("5_rvkho")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CapaPantalon" type="TextureRect" parent="Equipamiento2/PersonajeYSalud/ContenerdorPersonaje" unique_id=1188290114]
+layout_mode = 2
+offset_transform_scale = Vector2(0.9, 0.9)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CapaTorso" type="TextureRect" parent="Equipamiento2/PersonajeYSalud/ContenerdorPersonaje" unique_id=2095902800]
+layout_mode = 2
+offset_transform_scale = Vector2(0.9, 0.9)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CapaBotas" type="TextureRect" parent="Equipamiento2/PersonajeYSalud/ContenerdorPersonaje" unique_id=352531196]
+layout_mode = 2
+offset_transform_scale = Vector2(0.9, 0.9)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CapaSombrero" type="TextureRect" parent="Equipamiento2/PersonajeYSalud/ContenerdorPersonaje" unique_id=364234815]
+layout_mode = 2
+offset_transform_scale = Vector2(0.9, 0.9)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CapaArma" type="TextureRect" parent="Equipamiento2/PersonajeYSalud/ContenerdorPersonaje" unique_id=2117078844]
+layout_mode = 2
+offset_transform_scale = Vector2(0.9, 0.9)
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BarraSalud" type="TextureProgressBar" parent="Equipamiento2/PersonajeYSalud" unique_id=1038347646]
+texture_filter = 4
+custom_minimum_size = Vector2(120, 15)
+layout_mode = 2
+size_flags_horizontal = 4
+nine_patch_stretch = true
+texture_under = ExtResource("3_1vy64")
+texture_over = ExtResource("4_ixffu")
+texture_progress = ExtResource("5_kvs7e")
+script = ExtResource("5_ixffu")
+
+[node name="IndumentariaMC" type="MarginContainer" parent="Equipamiento2" unique_id=890931713]
+layout_mode = 2
+
+[node name="Indumentaria" type="VBoxContainer" parent="Equipamiento2/IndumentariaMC" unique_id=430279370]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="SlotSombrero" type="TextureRect" parent="Equipamiento2/IndumentariaMC/Indumentaria" unique_id=857829586]
+texture_filter = 1
+custom_minimum_size = Vector2(64, 64)
+custom_maximum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("9_rvkho")
+script = ExtResource("2_slot")
+rol = 2
+
+[node name="SlotArmadura" type="TextureRect" parent="Equipamiento2/IndumentariaMC/Indumentaria" unique_id=175947870]
+texture_filter = 1
+custom_minimum_size = Vector2(64, 64)
+custom_maximum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("10_50mke")
+script = ExtResource("2_slot")
+rol = 3
+
+[node name="SlotPantalones" type="TextureRect" parent="Equipamiento2/IndumentariaMC/Indumentaria" unique_id=1270969163]
+texture_filter = 1
+custom_minimum_size = Vector2(64, 64)
+custom_maximum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("11_x1idg")
+script = ExtResource("2_slot")
+rol = 4
+
+[node name="SlotBotas" type="TextureRect" parent="Equipamiento2/IndumentariaMC/Indumentaria" unique_id=502781864]
+texture_filter = 1
+custom_minimum_size = Vector2(64, 64)
+custom_maximum_size = Vector2(64, 64)
+layout_mode = 2
+texture = ExtResource("12_bgpit")
+script = ExtResource("2_slot")
+rol = 5
+
+[node name="Spacer" type="Control" parent="Equipamiento2" unique_id=663531869]
+layout_mode = 2
+
+[node name="Armas" type="HBoxContainer" parent="Equipamiento2" unique_id=766326916]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SlotArma" type="TextureRect" parent="Equipamiento2/Armas" unique_id=1453908539]
+texture_filter = 1
+custom_minimum_size = Vector2(160, 80)
+custom_maximum_size = Vector2(160, 80)
+layout_mode = 2
+texture = ExtResource("13_fw6gt")
+expand_mode = 1
+script = ExtResource("2_slot")
+rol = 6
+
+[node name="SlotArmaSecundaria" type="TextureRect" parent="Equipamiento2/Armas" unique_id=1464944783]
+texture_filter = 1
+custom_minimum_size = Vector2(80, 80)
+custom_maximum_size = Vector2(80, 80)
+layout_mode = 2
+texture = ExtResource("15_bgpit")
+expand_mode = 1
+script = ExtResource("2_slot")
+rol = 7

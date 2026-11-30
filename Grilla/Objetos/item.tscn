@@ -3,4 +3,33 @@
 [ext_resource type="Script" uid="uid://eulwu42b014x" path="res://Grilla/Scripts/Visual/item.gd" id="1_lft5x"]
 
 [node name="Item" type="Sprite2D" unique_id=595347924]
+texture_filter = 1
 script = ExtResource("1_lft5x")
+
+[node name="Cantidad" type="Label" parent="." unique_id=1681405037]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+
+[node name="IconoCategoria" type="TextureRect" parent="." unique_id=563745819]
+texture_filter = 1
+custom_minimum_size = Vector2(8, 8)
+custom_maximum_size = Vector2(32, 32)
+propagate_maximum_size = true
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 4
+
+[node name="IconoNivel" type="TextureRect" parent="." unique_id=2023640772]
+texture_filter = 1
+custom_minimum_size = Vector2(8, 8)
+custom_maximum_size = Vector2(32, 32)
+propagate_maximum_size = true
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 4
