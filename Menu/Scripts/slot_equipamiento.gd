@@ -67,7 +67,7 @@ func acepta(d: ItemData) -> bool:
 		return d.arma_secundaria
 	if not (d.tipo in TIPOS_ACEPTADOS[rol]):
 		return false
-	if rol == Rol.ARMA_PRINCIPAL:
+	if rol == Rol.ARMA_PRINCIPAL or rol == Rol.CONSUMIBLE:
 		return not d.arma_secundaria
 	return true
 
