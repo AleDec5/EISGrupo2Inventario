@@ -239,6 +239,7 @@ func mostrar_info(item: Node, slot_origen: SlotEquipamiento = null) -> void:
 	var tier_item: int = item.tier if item != null else data.tier
 	var nivel_item: int = item.nivel if item != null else data.nivel
 	_modal_detalle.mostrar_item(data, esta_equipado, tier_item, nivel_item)
+	Sonido.reproducir(Sonido.SFX.CLICK_1)
 
 	# Validar si el botón de acción debe estar habilitado
 	if esta_equipado:

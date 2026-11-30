@@ -19,7 +19,10 @@ var _item_actual: ItemData
 
 
 func _ready() -> void:
-	btn_volver.pressed.connect(func(): volver_presionado.emit())
+	btn_volver.pressed.connect(func(): 
+		volver_presionado.emit()
+		Sonido.reproducir(Sonido.SFX.CANCELAR)
+	)
 	btn_equipar.pressed.connect(func(): equipar_presionado.emit(_item_actual))
 	btn_usar.pressed.connect(func(): usar_presionado.emit(_item_actual))
 	icono_tier.visible = false
