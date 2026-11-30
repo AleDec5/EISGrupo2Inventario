@@ -2,13 +2,13 @@
 
 [ext_resource type="PackedScene" uid="uid://pjwyk6ycpejl" path="res://Grilla/Objetos/grilla.tscn" id="1_g4a5h"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tgggm"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3c231"]
 
 [node name="ContenedorInventario" type="PanelContainer" unique_id=779586883]
 offset_left = 20.0
 offset_right = 620.0
 offset_bottom = 575.0
-theme_override_styles/panel = SubResource("StyleBoxEmpty_tgggm")
+theme_override_styles/panel = SubResource("StyleBoxTexture_3c231")
 
 [node name="Inventario" type="VBoxContainer" parent="." unique_id=258774619]
 layout_mode = 2

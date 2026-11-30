@@ -4,9 +4,6 @@
 [ext_resource type="Script" uid="uid://cp05ixukuenfp" path="res://Grilla/Scripts/Visual/grilla.gd" id="1_fq7lf"]
 [ext_resource type="PackedScene" uid="uid://ck5a8xg7to7c2" path="res://Grilla/Objetos/item.tscn" id="2_fq556"]
 [ext_resource type="Script" uid="uid://x0iaucbqh0di" path="res://Grilla/Scripts/Datos/item_data.gd" id="2_rf6od"]
-[ext_resource type="Texture2D" uid="uid://863f2xr1o4ok" path="res://Assets/Items/Equipables/Armas/ItemCajaMunicion.png" id="3_a2q78"]
-[ext_resource type="Texture2D" uid="uid://d1w700mlcytki" path="res://Grilla/Assets/ItemRed.png" id="3_fyf55"]
-[ext_resource type="Texture2D" uid="uid://li0nllsmjtjq" path="res://Grilla/Assets/ItemGreen.png" id="4_s6ksn"]
 [ext_resource type="Texture2D" uid="uid://dvqbacqivb4ig" path="res://Assets/Personaje/Armas/EspadaRoja.png" id="3_8bqdx"]
 [ext_resource type="Texture2D" uid="uid://863f2xr1o4ok" path="res://Assets/Items/Equipables/Armas/ItemCajaMunicion.png" id="3_m0snj"]
 [ext_resource type="Texture2D" uid="uid://cvxtw2rrhskr" path="res://Assets/Personaje/Armas/Pistola.png" id="5_eo6bj"]
@@ -320,34 +317,12 @@ cantidad_inicial = 9
 calibre = "Rifle"
 metadata/_custom_type_script = "uid://x0iaucbqh0di"
 
-[sub_resource type="Resource" id="Resource_4vqr3"]
-script = ExtResource("2_rf6od")
-nombre = "Munición venenosa"
-descripcion = "Envenena al enemigo durante 3 segundos, ralentizándolo su velocidad en un 50%, y dañándolo por segundo por el 5% de su vida máxima. El efecto no se acumula, y cada bala reinicia la duración."
-tipo = 9
-texture = ExtResource("4_s6ksn")
-stackeable = true
-cantidad_inicial = 7
-calibre = "Rifle"
-metadata/_custom_type_script = "uid://x0iaucbqh0di"
-
-[sub_resource type="Resource" id="Resource_m86do"]
-script = ExtResource("2_rf6od")
-nombre = "Munición incendiaria"
-descripcion = "Envuelve en llamas al objetivo durante 4 segundos. La quemadura causa en el enemigo una reducción del 25% de su daño, reduce en 30% su defensa, y lo daña por el 2% de su vida actual por segundo. El DPS es acumulable (5 stacks máximo). Cada bala aumenta en un 10% la duración del efecto."
-tipo = 9
-texture = ExtResource("3_fyf55")
-stackeable = true
-cantidad_inicial = 5
-calibre = "Rifle"
-metadata/_custom_type_script = "uid://x0iaucbqh0di"
-
 [sub_resource type="Resource" id="Resource_n0rml"]
 script = ExtResource("2_rf6od")
 nombre = "Munición normal"
 descripcion = "Munición estándar de fusil. Sin efectos especiales."
 tipo = 9
-texture = ExtResource("3_a2q78")
+texture = ExtResource("3_m0snj")
 stackeable = true
 cantidad_inicial = 12
 dano = 20.0
@@ -370,7 +345,7 @@ offset_right = 70.0
 offset_bottom = 40.0
 theme_override_styles/panel = SubResource("StyleBoxEmpty_g4a5h")
 script = ExtResource("1_efp76")
-items = Array[ExtResource("2_rf6od")]([SubResource("Resource_p1rba"), SubResource("Resource_auoqk"), SubResource("Resource_s6ksn"), SubResource("Resource_qxa1s"), SubResource("Resource_w8k61"), SubResource("Resource_i8sdb"), SubResource("Resource_0lisf"), SubResource("Resource_rf6od"), SubResource("Resource_egqu4"), SubResource("Resource_d5d12"), SubResource("Resource_tgggm"), SubResource("Resource_o3kor"), SubResource("Resource_ne8bb"), SubResource("Resource_8iw6o"), SubResource("Resource_8bqdx"), SubResource("Resource_eo6bj"), SubResource("Resource_trhmw"), SubResource("Resource_gpstx"), SubResource("Resource_o8qx6"), SubResource("Resource_1iarf"), SubResource("Resource_pn52p"), SubResource("Resource_4v8t0"), SubResource("Resource_4vqr3"), SubResource("Resource_m86do"), SubResource("Resource_n0rml")])
+items = Array[ExtResource("2_rf6od")]([SubResource("Resource_p1rba"), SubResource("Resource_auoqk"), SubResource("Resource_s6ksn"), SubResource("Resource_qxa1s"), SubResource("Resource_w8k61"), SubResource("Resource_i8sdb"), SubResource("Resource_0lisf"), SubResource("Resource_rf6od"), SubResource("Resource_egqu4"), SubResource("Resource_d5d12"), SubResource("Resource_tgggm"), SubResource("Resource_o3kor"), SubResource("Resource_ne8bb"), SubResource("Resource_8iw6o"), SubResource("Resource_8bqdx"), SubResource("Resource_eo6bj"), SubResource("Resource_trhmw"), SubResource("Resource_gpstx"), SubResource("Resource_o8qx6"), SubResource("Resource_1iarf"), SubResource("Resource_pn52p"), SubResource("Resource_4v8t0"), SubResource("Resource_n0rml")])
 item_scene = ExtResource("2_fq556")
 
 [node name="Grilla" type="GridContainer" parent="Inventario" unique_id=662261994]
